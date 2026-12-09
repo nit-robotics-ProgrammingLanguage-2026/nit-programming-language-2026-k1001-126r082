@@ -35,5 +35,14 @@ Student data[18] = {
 
     /* TODO: idx が有効範囲 (0〜17) なら data[idx].id を、範囲外なら ERR を出力 */
 
+    if (idx >= 0 && idx < 18)
+    {
+        printf("%d", data[idx].id);
+    }
+    else
+    {
+        printf("ERR");
+    }
+
     return 0;
 }
